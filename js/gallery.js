@@ -1,5 +1,3 @@
-basicLightbox.min.js
-
 const images = [
   {
     preview:
@@ -65,6 +63,8 @@ const images = [
     description: 'Lighthouse Coast Sea',
   },
 ];
+
+
 
 const galleryEl = document.querySelector('.gallery');
 
